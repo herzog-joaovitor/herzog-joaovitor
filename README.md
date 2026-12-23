@@ -6,6 +6,12 @@ Software developer in Vitória, Brazil. I build web applications and automations
 
 ## Projects
 
+### Line Watch · [live demo](https://linewatch.joaovitor-herzog.com) · [code](https://github.com/herzog-joaovitor/line-watch)
+
+A live control room for a simulated bottling line that visitors can break and repair. Alarms and actions reach every open screen, readings missed while a machine is offline are recovered, and each incident ends in a report.
+
+`TypeScript` `Node.js` `PostgreSQL` `WebSocket` `React` `Three.js` `Playwright` `Docker`
+
 ### Inbox to Order · [live demo](https://orders.joaovitor-herzog.com) · [code](https://github.com/herzog-joaovitor/inbox-to-order)
 
 Turns customer orders sent as messages, emails and PDFs into checked orders in a company's system. An open AI model reads the message, code matches and checks every item, and a person reviews anything doubtful.
