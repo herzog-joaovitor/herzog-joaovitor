@@ -1,0 +1,32 @@
+# Hi, I'm João Vitor
+
+Software developer in Vitória, Brazil. I build web applications and automations that take repetitive work off people's hands, from the database to the interface.
+
+**[Résumé](https://cv-45t.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/joaovitor-cruz)**
+
+## Projects
+
+### Inbox to Order · [live demo](https://inbox-to-order.pages.dev)
+
+Turns customer orders sent as messages, emails and PDFs into checked orders in a company's system. An open AI model reads the message, code matches and checks every item, and a person reviews anything doubtful.
+
+`Python` `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` `Cloudflare Workers AI`
+
+### FaceMatch · [live demo](https://facematch-5pf.pages.dev) · [code](https://github.com/herzog-joaovitor/FaceMatch)
+
+Compares faces in a photo or live camera with Rio de Janeiro's public wanted-persons list. The match threshold was measured on the real list to avoid flagging the wrong person. Undergraduate thesis, built with [Leonan Maycon](https://github.com/LeonanMaycon).
+
+`Python` `FastAPI` `DeepFace` `React` `TypeScript` `MediaPipe` `Docker`
+
+### STEP English School · [live site](https://step-english-school.pages.dev)
+
+Website for an English school, where visitors climb a 3D staircase by scrolling. Built without a framework or a build step, and designed for phones first.
+
+`JavaScript` `three.js` `HTML` `CSS`
+
+## Background
+
+- **Software Developer** at Prosperi, since June 2024. Previously an intern there.
+- **Postgraduate Diploma in Full Stack Development**, FIAP, 2026
+- **BS in Computer Engineering**, FAESA, 2024
+- **Languages:** Portuguese, English and Spanish
