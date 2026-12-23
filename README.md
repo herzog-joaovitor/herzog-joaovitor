@@ -12,7 +12,7 @@ Turns customer orders sent as messages, emails and PDFs into checked orders in a
 
 `Python` `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` `Cloudflare Workers AI`
 
-### FaceMatch · [live demo](https://facematch-5pf.pages.dev) · [code](https://github.com/herzog-joaovitor/FaceMatch)
+### FaceMatch · [live demo](https://facematch.joaovitor-herzog.com) · [code](https://github.com/herzog-joaovitor/FaceMatch)
 
 Compares faces in a photo or live camera with Rio de Janeiro's public wanted-persons list. The match threshold was measured on the real list to avoid flagging the wrong person. Undergraduate thesis, built with [Leonan Maycon](https://github.com/LeonanMaycon).
 
