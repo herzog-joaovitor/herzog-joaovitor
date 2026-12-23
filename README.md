@@ -6,7 +6,7 @@ Software developer in Vitória, Brazil. I build web applications and automations
 
 ## Projects
 
-### Inbox to Order · [live demo](https://inbox-to-order.pages.dev)
+### Inbox to Order · [live demo](https://inbox-to-order.pages.dev) · [code](https://github.com/herzog-joaovitor/inbox-to-order)
 
 Turns customer orders sent as messages, emails and PDFs into checked orders in a company's system. An open AI model reads the message, code matches and checks every item, and a person reviews anything doubtful.
 
@@ -18,7 +18,7 @@ Compares faces in a photo or live camera with Rio de Janeiro's public wanted-per
 
 `Python` `FastAPI` `DeepFace` `React` `TypeScript` `MediaPipe` `Docker`
 
-### STEP English School · [live site](https://step-english-school.pages.dev)
+### STEP English School · [live site](https://step-english-school.pages.dev) · [code](https://github.com/herzog-joaovitor/step-english-school)
 
 Website for an English school, where visitors climb a 3D staircase by scrolling. Built without a framework or a build step, and designed for phones first.
 
