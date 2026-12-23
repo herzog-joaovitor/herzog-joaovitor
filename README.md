@@ -2,11 +2,11 @@
 
 Software developer in Vitória, Brazil. I build web applications and automations that take repetitive work off people's hands, from the database to the interface.
 
-**[Résumé](https://cv-45t.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/joaovitor-cruz)**
+**[Résumé](https://joaovitor-herzog.com)** · **[LinkedIn](https://www.linkedin.com/in/joaovitor-cruz)**
 
 ## Projects
 
-### Inbox to Order · [live demo](https://inbox-to-order.pages.dev) · [code](https://github.com/herzog-joaovitor/inbox-to-order)
+### Inbox to Order · [live demo](https://orders.joaovitor-herzog.com) · [code](https://github.com/herzog-joaovitor/inbox-to-order)
 
 Turns customer orders sent as messages, emails and PDFs into checked orders in a company's system. An open AI model reads the message, code matches and checks every item, and a person reviews anything doubtful.
 
